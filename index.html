@@ -1,18 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Juego de memoria Simon: repite la secuencia de colores." />
+    <title>Simon: juego de memoria</title>
     <link rel="stylesheet" href="style.css" />
     <script src="juego.js" defer></script>
-    <title>PAGINA DE JUEGO</title>
   </head>
   <body>
-    <div clas="gameboard">
-      <dv i="celeste" class="color celeste left" data-color="celeste"></div>
-      <div id="violeta" cass="color violeta right" data-color="violeta"><dv>
-      <div i="naranja" clas="color naranja left" data-color="naranja"></div>
-      <dv id="verde" class="color verde right" data-color="verde"><div>
-      <buton iclass="btn-start" onclick="empezarJuego()">Empezar a jugar!</buton>
-    <div>
+    <main>
+      <h1>Simon</h1>
+      <p id="estado" role="status">Memoriza la secuencia y repítela.</p>
+
+      <div class="gameboard">
+        <button type="button" class="color celeste" data-color="celeste" aria-label="Celeste" disabled></button>
+        <button type="button" class="color violeta" data-color="violeta" aria-label="Violeta" disabled></button>
+        <button type="button" class="color naranja" data-color="naranja" aria-label="Naranja" disabled></button>
+        <button type="button" class="color verde" data-color="verde" aria-label="Verde" disabled></button>
+      </div>
+
+      <p class="marcador">Nivel: <span id="nivel">0</span> · Récord: <span id="record">0</span></p>
+      <button type="button" id="empezar" class="btn-start">¡Empezar a jugar!</button>
+    </main>
+  </body>
 </html>
